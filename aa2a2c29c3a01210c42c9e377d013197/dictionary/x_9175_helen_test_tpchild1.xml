@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b0c271a3c37a6210c42c9e377d013148" extends="x_9175_helen_test_taskparent" label="TPChild1" max_length="40" name="x_9175_helen_test_tpchild1" type="collection"/>
+</database>

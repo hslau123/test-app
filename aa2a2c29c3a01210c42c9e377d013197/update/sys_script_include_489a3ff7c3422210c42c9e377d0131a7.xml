@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_9175_helen_test.HelenTest</api_name>
+        <caller_access>1</caller_access>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>HelenTest</name>
+        <sandbox_callable>true</sandbox_callable>
+        <script><![CDATA[var HelenTest = Class.create();
+HelenTest.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    //initialize: function() {},
+	something:function(){
+		/*
+		gs.debug("hsl- temp_id" + temp_id);
+		temp_id = this.getParameter('sysparm_id');
+		
+		var result = {
+			sysid: temp_id,
+		};
+*/
+var temp_id = this.getParameter('sysparm_sys_id');
+
+		
+		var num="";
+
+		var gr = new GlideRecord("x_9175_helen_test_helen_table_1");
+
+		gr.addQuery("sys_id", temp_id);//	f348c580c31e2210c42c9e377d01315f
+	
+		gr.query();
+
+		while(gr.next()){
+			num = gr.getValue("number");
+		}
+
+		var result = {
+			sysid: temp_id,
+			number:num,
+			debug: "some more",
+		};
+		return JSON.stringify(result);
+	},	
+    type: 'HelenTest',
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-17 16:49:10</sys_created_on>
+        <sys_id>489a3ff7c3422210c42c9e377d0131a7</sys_id>
+        <sys_mod_count>47</sys_mod_count>
+        <sys_name>HelenTest</sys_name>
+        <sys_package display_value="Helen test app simple 1" source="x_9175_helen_test">aa2a2c29c3a01210c42c9e377d013197</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Helen test app simple 1">aa2a2c29c3a01210c42c9e377d013197</sys_scope>
+        <sys_update_name>sys_script_include_489a3ff7c3422210c42c9e377d0131a7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-17 22:32:28</sys_updated_on>
+    </sys_script_include>
+</record_update>

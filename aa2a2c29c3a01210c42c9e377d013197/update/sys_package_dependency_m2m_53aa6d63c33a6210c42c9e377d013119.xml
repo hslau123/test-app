@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">5a81893b8d020210d0ad51af41866359</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-23 18:27:28</sys_created_on>
+        <sys_id>53aa6d63c33a6210c42c9e377d013119</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Helen test app simple 1" source="x_9175_helen_test">aa2a2c29c3a01210c42c9e377d013197</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-23 18:27:28</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
